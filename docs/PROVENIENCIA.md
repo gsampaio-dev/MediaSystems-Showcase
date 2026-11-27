@@ -1,7 +1,7 @@
 # Proveniência das evidências
 
-Produzi as capturas em cópias temporárias das aplicações com configurações isoladas, banco novo, identidades fictícias e acesso restrito ao ambiente local. Preparei dados fictícios para a fila desktop e preenchi o catálogo web por ingestão HTTP em loopback. O layout web recebeu configuração demonstrativa e ajustes temporários de texto; as regras de processamento e ingestão foram preservadas.
+Produzi as seis capturas em variantes demonstrativas isoladas, com dados fictícios e acesso restrito ao ambiente local. No VCR Pro, ajustei temporariamente os rótulos de operação e fila. No Media Archive, simplifiquei a navegação, os filtros visíveis, os textos e a apresentação da área administrativa. Mantive as regras de processamento e ingestão das aplicações.
 
-Gerei a mídia de teste localmente pelo FFmpeg com padrões geométricos e áudio sintético. As miniaturas demonstrativas foram derivadas dessa amostra. Nenhum arquivo audiovisual acompanha este showcase.
+Para a demonstração visual, gerei três vídeos sintéticos com FFmpeg, extraí as miniaturas e ingeri os três registros via HTTP em loopback em um banco novo. Usei o formulário administrativo da aplicação para ajustar os títulos. A auditoria técnica anterior foi um ensaio separado e utilizou um único registro de ingestão.
 
-Neste momento, compartilho duas capturas do desktop, recodificadas como PNG sem metadados adicionais. Estou preparando novas capturas web. Limitei a revisão ao material deste showcase, não ao histórico dos projetos originais. Não incluo código-fonte, configurações, bancos, logs, credenciais ou relatórios internos.
+Revisei as quatro capturas web e as duas do desktop em resolução original. Recodifiquei os PNGs para retirar metadados e conferi que os pixels permaneceram idênticos. O material publicado contém documentação e capturas da interface. Os arquivos de mídia, código-fonte, configurações, bancos, logs, credenciais e relatórios internos ficam fora do showcase.

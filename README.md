@@ -21,7 +21,7 @@ Orquestração de subprocessos, filas persistentes, critérios de duração e in
 
 <table><tr><td width="50%"><img src="vcr-pro/assets/screenshots/operacao.png" alt="Painel de operação em repouso" width="100%"></td><td width="50%"><img src="vcr-pro/assets/screenshots/fila.png" alt="Fila persistente com registros fictícios" width="100%"></td></tr></table>
 
-Capturas da aplicação WPF com ambiente de demonstração isolado; os estados da fila são fictícios, não métricas de operação real.
+Fiz as capturas da aplicação WPF em uma variante demonstrativa isolada, com ajustes temporários nos rótulos. Os estados da fila são fictícios.
 
 **Stack:** C# · .NET 10 · WPF · SQLite · FFmpeg · FFprobe · xUnit
 
@@ -31,7 +31,9 @@ Capturas da aplicação WPF com ambiente de demonstração isolado; os estados d
 
 Catálogo audiovisual com busca textual, filtros, taxonomia, administração por papel, persistência relacional e API de ingestão idempotente.
 
-Validei a ingestão HTTP em ambiente local com dados sintéticos e miniaturas geradas para testes. Ainda não validei a reprodução de vídeo. Estou preparando novas capturas da interface demonstrativa.
+<table><tr><td width="50%"><img src="media-archive/assets/screenshots/busca.png" alt="Resultados da busca e filtros do catálogo sintético" width="100%"></td><td width="50%"><img src="media-archive/assets/screenshots/gerenciamento.png" alt="Formulário de edição de metadados e lista de vídeos" width="100%"></td></tr></table>
+
+Para as capturas, montei um catálogo com três registros sintéticos em uma variante demonstrativa com ajustes temporários de apresentação. Na auditoria técnica anterior, validei a ingestão HTTP local com um único registro. O player da demonstração exibe um quadro informativo, e a reprodução de vídeo segue fora da validação.
 
 **Stack:** C# · ASP.NET Core · Razor Pages · EF Core · SQLite/FTS5 · HTML · CSS · JavaScript · xUnit
 
