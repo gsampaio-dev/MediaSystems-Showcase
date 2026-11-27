@@ -1,6 +1,6 @@
 # VCR Pro — processamento e automação de mídia
 
-Aplicativo desktop C#/.NET 10 com WPF. O motor coordena processos externos, valida arquivos, registra metadados e mantém estados persistentes para recuperação e novas tentativas.
+Desenvolvi este aplicativo desktop em C#/.NET 10 com WPF. O motor coordena processos externos, valida arquivos, registra metadados e mantém estados persistentes para recuperação e novas tentativas.
 
 ## Interface
 
@@ -8,7 +8,7 @@ Aplicativo desktop C#/.NET 10 com WPF. O motor coordena processos externos, vali
 
 ![Fila de tarefas de demonstração](assets/screenshots/fila.png)
 
-Capturas reais da interface em cópia temporária. Descoberta e transferência externa permaneceram inativas; nomes, contas e estados são fictícios.
+Capturei a interface em uma cópia temporária, com nomes, contas e estados fictícios. Mantive a descoberta e a transferência externa desativadas.
 
 ## Engenharia
 
@@ -20,8 +20,8 @@ Capturas reais da interface em cópia temporária. Descoberta e transferência e
 
 ## Validação e estado
 
-Build Release sem erros ou avisos. 918 testes selecionados aprovados, zero falhas; dois cenários excluídos antes da execução. A validação independente de três arquivos sintéticos comprovou rejeição por duração, aprovação e preservação de arquivo inconclusivo. O cliente HTTP foi exercitado em loopback. Não houve descoberta externa, upload externo nem teste de limpeza em acervo real.
+Na validação local, obtive um build Release sem erros ou avisos e 918 testes selecionados aprovados, sem falhas; dois cenários excluídos antes da execução. A validação independente de três arquivos sintéticos comprovou rejeição por duração, aprovação e preservação de arquivo inconclusivo. O cliente HTTP foi exercitado em loopback. Não incluí descoberta externa, upload externo ou limpeza de acervo real na validação.
 
-A versão auditada possui alterações locais não publicadas no repositório privado. O código requer adaptação para outras fontes compatíveis e autorizadas.
+A versão auditada possui alterações locais não publicadas no repositório privado. Para utilizar outras fontes autorizadas, ainda preciso adaptar e homologar as integrações.
 
 [Validação detalhada](../docs/VALIDACAO.md) · [Voltar](../README.md)

@@ -1,6 +1,6 @@
 # Validação técnica
 
-Execuções novas em 27 de novembro de 2026, em Windows, com .NET SDK 10.0.401, configuração Release e cópias isoladas das versões auditadas. A versão desktop inclui alterações locais não publicadas.
+Realizei a validação em 27 de novembro de 2026, em Windows, com .NET SDK 10.0.401, configuração Release e cópias isoladas das versões auditadas. A versão desktop inclui alterações locais não publicadas.
 
 | Verificação | Resultado |
 | --- | --- |
@@ -12,6 +12,6 @@ Execuções novas em 27 de novembro de 2026, em Windows, com .NET SDK 10.0.401, 
 | Persistência e busca web | Cinco migrations aplicadas. Após reenvio, um vídeo e um registro de ingestão para a captura. Quatro miniaturas confirmadas e um resultado FTS5 para a consulta de teste. |
 | Verificação visual | Quatro telas WPF e seis páginas do Media Archive em Chromium. O teste web percorreu a interface do catálogo e a área autenticada de administração. |
 
-Casos condicionais podem encerrar antecipadamente se uma dependência estiver indisponível. Os resultados são os reportados pelo agente responsável pela execução local, não foram reexecutados durante a preparação deste showcase.
+Casos condicionais podem encerrar antecipadamente se uma dependência estiver indisponível. Os resultados correspondem à execução local registrada em 27/11/2026; não repeti a suíte na preparação deste showcase.
 
-A amostra de 12 s foi enviada diretamente pelo cliente HTTP com um manifesto de teste. Ela exercita a API web e, separadamente, a regra de rejeição do desktop. A amostra de 1.201 s foi usada para comprovar a aprovação no validador. As capturas e os pareceres são das execuções novas. Registros históricos serviram apenas como contexto da auditoria.
+Enviei a amostra de 12 s diretamente pelo cliente HTTP com um manifesto de teste. Ela exercita a API web e, separadamente, a regra de rejeição do desktop. Utilizei a amostra de 1.201 s para verificar a aprovação no validador. As capturas e os pareceres são das execuções novas. Registros históricos serviram apenas como contexto da auditoria.

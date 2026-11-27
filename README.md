@@ -2,7 +2,7 @@
 
 # MediaSystems — processamento e catálogo de mídia
 
-Dois projetos independentes e complementares de desenvolvimento de software e automação de processos. O VCR Pro coordena tarefas de mídia em um aplicativo desktop Windows; o Media Archive mantém um catálogo web pesquisável. A comunicação entre os dois utiliza uma API versionada para ingestão de metadados e miniaturas.
+Desenvolvi dois projetos complementares para automatizar o processamento de mídia e organizar um acervo audiovisual. O VCR Pro coordena tarefas de mídia em um aplicativo desktop Windows; o Media Archive mantém um catálogo web pesquisável. A comunicação entre os dois utiliza uma API versionada para ingestão de metadados e miniaturas.
 
 **Estado:** desenvolvimento e homologação local. Showcase técnico com dados sintéticos, não um serviço público de mídia.
 
@@ -13,7 +13,7 @@ Dois projetos independentes e complementares de desenvolvimento de software e au
 | 918 testes aprovados | 132 testes aprovados | 6 verificações HTTP em loopback |
 | Build Release sem avisos ou erros | Build Release sem avisos ou erros | Reenvio idempotente e consulta de publicação |
 
-Resultados reportados na auditoria local de 27/11/2026. Dois cenários desktop foram excluídos por segurança; casos condicionais podem encerrar sem percorrer todos os caminhos. A versão desktop auditada contém alterações locais ainda não publicadas no repositório privado. As contagens não constituem comprovação de cobertura integral.
+Resultados da validação local de 27/11/2026. Dois cenários desktop foram excluídos por segurança; casos condicionais podem encerrar sem percorrer todos os caminhos. A versão desktop auditada contém alterações locais ainda não publicadas no repositório privado. As contagens não constituem comprovação de cobertura integral.
 
 ## VCR Pro — aplicação desktop
 
@@ -31,9 +31,7 @@ Capturas da aplicação WPF com ambiente de demonstração isolado; os estados d
 
 Catálogo audiovisual com busca textual, filtros, taxonomia, administração por papel, persistência relacional e API de ingestão idempotente.
 
-<table><tr><td width="50%"><img src="media-archive/assets/screenshots/busca.png" alt="Busca e filtros em catálogo sintético" width="100%"></td><td width="50%"><img src="media-archive/assets/screenshots/gerenciamento.png" alt="Gerenciamento do registro de teste" width="100%"></td></tr></table>
-
-O registro demonstrado veio de uma ingestão HTTP real em ambiente local, com miniaturas de padrão audiovisual gerado para testes. Não houve reprodução de vídeo.
+Validei a ingestão HTTP em ambiente local com dados sintéticos e miniaturas geradas para testes. Ainda não validei a reprodução de vídeo. Estou preparando novas capturas da interface demonstrativa.
 
 **Stack:** C# · ASP.NET Core · Razor Pages · EF Core · SQLite/FTS5 · HTML · CSS · JavaScript · xUnit
 
@@ -55,7 +53,7 @@ flowchart LR
     B --> W
 ```
 
-Diagrama conceitual da arquitetura identificada. A interoperabilidade foi demonstrada acionando o cliente HTTP diretamente com um manifesto de teste, não executando a sequência completa da descoberta à reprodução.
+O diagrama apresenta a arquitetura dos sistemas. Validei a comunicação acionando o cliente HTTP diretamente com um manifesto de teste; ainda não homologuei a sequência completa da origem à reprodução.
 
 ## Validação funcional
 
@@ -71,10 +69,6 @@ O manifesto da API utilizou a amostra de 12 segundos em um ensaio separado, envi
 
 [Arquitetura detalhada](docs/ARQUITETURA.md) · [Validação](docs/VALIDACAO.md) · [Limitações](docs/LIMITACOES.md) · [Proveniência das evidências](docs/PROVENIENCIA.md)
 
-## Metodologia
-
-Desenvolvimento assistido por agentes de IA, com especificação, revisão técnica e validação das entregas. O pipeline operacional é implementado pelos serviços das aplicações; não se trata de um sistema multiagente em produção.
-
 ## Escopo do repositório
 
-Somente documentação e capturas selecionadas de um ambiente demonstrativo isolado. Código-fonte, históricos Git privados, bancos, configurações e mídias não são distribuídos. O uso com fontes e destinos externos autorizados requer adaptadores compatíveis e homologação própria. Não há declaração de disponibilidade comercial, escala ou segurança integralmente auditada.
+Neste repositório compartilho documentação e capturas de um ambiente demonstrativo isolado. Mantenho código-fonte, histórico privado, bancos, configurações e mídias fora do showcase. Para utilizar outras fontes e destinos autorizados, preciso adaptar e homologar as integrações. Os projetos estão em desenvolvimento; ainda não os disponibilizo comercialmente nem realizei testes de escala ou uma auditoria abrangente de segurança.

@@ -1,18 +1,10 @@
 # Media Archive — catálogo e ingestão
 
-Aplicação web ASP.NET Core/.NET 10 com Razor Pages e persistência EF Core/SQLite. Oferece catálogo pesquisável, administração e ingestão versionada de metadados e miniaturas.
+Desenvolvi esta aplicação web com ASP.NET Core/.NET 10 com Razor Pages e persistência EF Core/SQLite. Oferece catálogo pesquisável, administração e ingestão versionada de metadados e miniaturas.
 
 ## Interface
 
-![Busca e filtros](assets/screenshots/busca.png)
-
-![Detalhe com quadro de demonstração](assets/screenshots/detalhe.png)
-
-![Painel administrativo](assets/screenshots/administracao.png)
-
-![Gerenciamento do registro ingerido](assets/screenshots/gerenciamento.png)
-
-O catálogo de teste contém um registro sintético. O player apresenta um quadro de demonstração, sem reproduzir vídeo. A administração foi acessada com uma conta local descartável.
+Utilizo um catálogo de teste com um registro sintético e uma conta administrativa local descartável. O player apresenta apenas um quadro demonstrativo. Estou preparando novas capturas da interface; ainda não validei a reprodução de vídeo.
 
 ## Engenharia
 
@@ -25,6 +17,6 @@ O catálogo de teste contém um registro sintético. O player apresenta um quadr
 
 ## Validação e estado
 
-Build Release sem erros ou avisos. 132 testes aprovados (90 de serviços e 42 HTTP). Cinco migrations em SQLite novo. A ingestão local confirmou criação, reenvio idempotente, consulta, persistência e busca. Reprodução e integração externa permanecem fora da homologação.
+Na validação local, obtive um build Release sem erros ou avisos e 132 testes aprovados (90 de serviços e 42 HTTP). Cinco migrations em SQLite novo. A ingestão local confirmou criação, reenvio idempotente, consulta, persistência e busca. Ainda não homologuei a reprodução nem a integração externa.
 
 [Validação detalhada](../docs/VALIDACAO.md) · [Voltar](../README.md)
